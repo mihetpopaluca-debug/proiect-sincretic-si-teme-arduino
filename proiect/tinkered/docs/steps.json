@@ -1,0 +1,100 @@
+[
+  {
+    "order": 1,
+    "title": "Confirm project scope and safety boundaries",
+    "mode": "both",
+    "instructions": "This build uses one low-side MOSFET heater branch and one LM35 measurement path with electrical disturbance injection. Keep 12V heater wiring physically separate from low-power breadboard logic wiring.",
+    "notes": "Do not route lamp current through breadboard strips."
+  },
+  {
+    "order": 2,
+    "title": "Place logic-side parts for simulation",
+    "mode": "simulation",
+    "instructions": "Use the existing 3D layout generated in wiring/wiring.json. Keep Arduino Uno as fixture beside the breadboard. Buttons connect to D2/D3/D4/D5 with INPUT_PULLUP-to-GND topology.",
+    "notes": "No manual hole edits required if wiring file is loaded."
+  },
+  {
+    "order": 3,
+    "title": "Wire LCD I2C",
+    "mode": "both",
+    "instructions": "Connect LCD VCC->5V, GND->GND, SDA->A4/SDA, SCL->A5/SCL.",
+    "notes": "Address in firmware is 0x27."
+  },
+  {
+    "order": 4,
+    "title": "Wire heater MOSFET control",
+    "mode": "both",
+    "instructions": "Connect D9->220ohm->MOSFET gate. Add 10k gate pulldown to GND. MOSFET source to common ground.",
+    "notes": "Model is bare IRLZ44N low-side topology; physical module terminal mapping must be confirmed before wiring hardware."
+  },
+  {
+    "order": 5,
+    "title": "Wire 12V heater branch",
+    "mode": "simulation",
+    "instructions": "Simulation branch is battery12V+ -> 24ohm -> 4.7ohm -> MOSFET drain -> MOSFET source -> battery12V-.",
+    "notes": "This is a nominal hot-load lamp approximation (~28.7ohm, ~5.02W @12V), not a physical lamp substitute."
+  },
+  {
+    "order": 6,
+    "title": "Physical heater branch wiring",
+    "mode": "physical",
+    "instructions": "Use the real incandescent bulb and holder in place of simulation resistors. Wire +12V -> fuse -> switch -> thermal cutoff -> lamp -> MOSFET drain -> MOSFET source -> supply negative.",
+    "notes": "Use terminal blocks/crimps and suitably rated wire. Keep this branch off breadboard."
+  },
+  {
+    "order": 7,
+    "title": "Establish common reference ground",
+    "mode": "both",
+    "instructions": "Join Arduino GND and heater-supply negative at one common reference node used by MOSFET source.",
+    "notes": "Never connect 12V to Arduino 5V or analog pins."
+  },
+  {
+    "order": 8,
+    "title": "Wire LM35 simulation and sensing paths",
+    "mode": "simulation",
+    "instructions": "Use potentiometer SIG as LM35SIG. Route LM35SIG -> 2.2k -> A0 and LM35SIG -> 2.2k -> A1. Add LM35SIG -> 10k -> GND bias.",
+    "notes": "A1 is monitoring branch from same source, not independent redundancy."
+  },
+  {
+    "order": 9,
+    "title": "Wire disturbance shunt network",
+    "mode": "both",
+    "instructions": "Wire D10 -> 10k -> 10k -> 10k -> 10k -> 10k -> A0. Firmware drives D10 LOW to connect shunt and INPUT (Hi-Z) to release.",
+    "notes": "D10 is never driven HIGH."
+  },
+  {
+    "order": 10,
+    "title": "Add analog filtering and decoupling",
+    "mode": "both",
+    "instructions": "Place 100nF from A0->GND, 100nF from A1->GND, and 100nF from 5V->GND near sensor-input wiring.",
+    "notes": "These are signal/filter decouplers, not bulk power capacitors."
+  },
+  {
+    "order": 11,
+    "title": "Load firmware and verify compile",
+    "mode": "both",
+    "instructions": "Use current src/main.cpp + src/config.h. Build target is Arduino Uno. Verify successful compile before runtime tests.",
+    "notes": "Current verified compile: success."
+  },
+  {
+    "order": 12,
+    "title": "Run baseline control tests",
+    "mode": "simulation",
+    "instructions": "Set defaults Tset=50C, heat=300s, hold=120s, cool=300s. Verify Start/Cancel, menu edits, EEPROM retention, and state transitions.",
+    "notes": "Thermal coupling is not automatic in this simulation; use manual sensor drive tests."
+  },
+  {
+    "order": 13,
+    "title": "Run disturbance tests",
+    "mode": "simulation",
+    "instructions": "During run, press OK to toggle disturbance scheduler. Confirm A0 changes while A1 remains monitor reference. Confirm OFF releases D10 to Hi-Z baseline.",
+    "notes": "Observe CSV: current_temperature, monitor_temperature, target_temperature, PWM_duty, phase, disturbance, error."
+  },
+  {
+    "order": 14,
+    "title": "Physical commissioning checklist",
+    "mode": "physical",
+    "instructions": "Before powering lamp: verify MOSFET module pinout, fuse type vs inrush, switch DC rating, thermal fuse placement near hazard zone, insulated mounting, and noncombustible enclosure support.",
+    "notes": "None of these mechanical/protection elements are simulator-validated in this project."
+  }
+]

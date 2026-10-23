@@ -1,0 +1,17 @@
+TEMA 2 - LCD SI TEMPERATURA
+Sursa: cerinta de laborator de pe Campus UPT.
+
+1. Afisati temperatura de la un senzor LM35 pe interfata seriala sau pe un display LCD cu 16 caractere si 2 randuri.
+2. Afisati ora curenta pornind de la un timp initial setat de voi (se va folosi Timer1).
+3. Afisajul se va actualiza la fiecare secunda, afisand temperatura curenta si ceasul incrementat.
+
+Codul se implementeaza folosind modulul ADC si un timer al microcontrolerului ATmega328P. Pentru display se foloseste biblioteca LiquidCrystal.h.
+Codul se incarca prin commit in repository-ul echipei sau ca fisier text pe Campus.
+
+Termenul afisat in antetul sarcinii la verificarea din 23.10.2026: 24.10.2026, ora 18:00, Romania.
+Textul vechi din descriere mentioneaza 25.10.2025; data nu coincide cu antetul curent.
+
+CONTINUT
+Tema2_LM35_Timer1.txt: codul pentru senzorul LM35 din cerinta.
+Tema2_TMP36_Timer1.txt: codul pentru senzorul TMP36 disponibil in Tinkercad.
+Fiecare TXT este identic cu fisierul INO corespunzator. Pentru Arduino IDE se foloseste varianta INO, nu acest fisier de cerinte.

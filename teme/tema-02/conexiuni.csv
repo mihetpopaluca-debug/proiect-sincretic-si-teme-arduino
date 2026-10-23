@@ -1,0 +1,19 @@
+a,an,b,bn,color,pass
+uno,5V,lcd,Power,red,True
+uno,GND,lcd,Ground,black,True
+lcd,Ground,lcd,Read/Write,black,True
+lcd,Ground,lcd,LED Cathode,black,True
+uno,5V,contrast,Terminal 1,red,True
+uno,GND,contrast,Terminal 2,black,True
+contrast,Wiper,lcd,Contrast,yellow,True
+uno,5V,backlight,Terminal 1,red,True
+backlight,Terminal 2,lcd,LED Anode,red,True
+uno,D12,lcd,Register Select,blue,True
+uno,D11,lcd,Enable,purple,True
+uno,D5,lcd,DB4,green,True
+uno,D4,lcd,DB5,turquoise,True
+uno,D3,lcd,DB6,orange,True
+uno,D2,lcd,DB7,yellow,True
+uno,5V,sensor,Power,red,True
+uno,GND,sensor,GND,black,True
+sensor,Vout,uno,A0,green,True

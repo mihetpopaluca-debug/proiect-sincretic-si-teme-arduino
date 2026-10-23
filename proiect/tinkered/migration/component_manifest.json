@@ -1,0 +1,214 @@
+{
+  "units": {
+    "length": "mm",
+    "voltage": "V",
+    "current": "A",
+    "resistance": "ohm",
+    "capacitance": "F",
+    "power": "W"
+  },
+  "components": [
+    {
+      "id": "arduino_1",
+      "simType": "arduino-uno",
+      "physicalEquivalent": "Arduino Uno R3",
+      "orientation": "USB connector reference edge",
+      "terminals": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D9",
+        "D10",
+        "A0",
+        "A1",
+        "A4/SDA",
+        "A5/SCL",
+        "5V",
+        "GND"
+      ],
+      "ratings": {
+        "logicVoltage": 5,
+        "adcBits": 10,
+        "recommendedPinCurrent_A": 0.02,
+        "absoluteMaximumPinCurrent_A": 0.04
+      },
+      "simulationSubstitution": null,
+      "notes": "40mA is an absolute maximum, not a design operating current. Use the actual Arduino/ATmega328P electrical limits.",
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 68.6,
+        "y": 53.4,
+        "z": 15
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "lcd_1",
+      "simType": "lcd-1602-i2c",
+      "physicalEquivalent": "HD44780 16x2 + PCF8574 backpack",
+      "orientation": "pin header side down, row1=GND,VCC,SDA,SCL",
+      "terminals": [
+        "GND",
+        "VCC",
+        "SDA",
+        "SCL"
+      ],
+      "ratings": {
+        "supplyMin": 4.5,
+        "supplyMax": 5.5
+      },
+      "datasheet": "PCF8574 / HD44780 module vendor-specific",
+      "simulationSubstitution": null,
+      "notes": "Tinkered registry indicates built-in I2C pull-ups.",
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 80,
+        "y": 36,
+        "z": 13
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "q_heat",
+      "simType": "mosfet-irlz44n",
+      "physicalEquivalent": "IRLZ44N bare low-side stage (NOT DFR0457 high-side module)",
+      "orientation": "TO-220 front view: G-D-S",
+      "terminals": [
+        "G",
+        "D",
+        "S"
+      ],
+      "ratings": {
+        "vdsMax": 55,
+        "idMax": 47
+      },
+      "simulationSubstitution": null,
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 10.2,
+        "y": 4.7,
+        "z": 16
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "pot_lm35",
+      "simType": "potentiometer-10000",
+      "physicalEquivalent": "LM35DZ (physical target, TO-92)",
+      "orientation": "simulation-only analog source",
+      "terminals": [
+        "VCC",
+        "SIG",
+        "GND"
+      ],
+      "ratings": {
+        "resistance": 10000
+      },
+      "simulationSubstitution": "Used only to emulate LM35 voltage (10mV/C).",
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 10,
+        "y": 10,
+        "z": 8
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "heater_sim",
+      "simType": [
+        "resistor-24",
+        "resistor-4.7"
+      ],
+      "physicalEquivalent": "One 12V 5W incandescent W5W/T10 lamp + holder",
+      "orientation": "series hot-load approximation",
+      "terminals": [
+        "t1",
+        "t2"
+      ],
+      "ratings": {
+        "equivalentResistanceHot": 28.7,
+        "powerAt12V": 5.017
+      },
+      "datasheet": "Automotive W5W lamp vendor datasheet",
+      "simulationSubstitution": "Nominal hot resistance only; cold inrush and thermal coupling not modeled.",
+      "simulationIds": [
+        "r_bulb_hot1",
+        "r_bulb_hot2"
+      ],
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 20,
+        "y": 5,
+        "z": 5
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "buttons",
+      "simType": "push-button",
+      "physicalEquivalent": "4x momentary push button",
+      "orientation": "A-side tied to GND, B-side to MCU input",
+      "terminals": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "ratings": {
+        "logicOnly": true
+      },
+      "datasheet": "generic tactile switch",
+      "simulationIds": [
+        "btn_ok",
+        "btn_cancel",
+        "btn_plus",
+        "btn_minus"
+      ],
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 6,
+        "y": 6,
+        "z": 5
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    },
+    {
+      "id": "bat_12",
+      "simType": "battery-12v",
+      "physicalEquivalent": "regulated 12V supply",
+      "orientation": "+V to heater branch, GND common reference",
+      "terminals": [
+        "VCC",
+        "GND"
+      ],
+      "ratings": {
+        "voltage": 12,
+        "recommendedCurrent": 2
+      },
+      "datasheet": "supply vendor datasheet",
+      "declaredApproximateVisualDimensions_mm": {
+        "x": 100,
+        "y": 50,
+        "z": 30
+      },
+      "physicalDimensionQualification": "Original declared visual approximation; not a verified exact physical envelope, especially for substitutes."
+    }
+  ],
+  "physicalOnlyRequired": [
+    "LM35DZ sensor",
+    "W5W/T10 incandescent lamp",
+    "lamp holder",
+    "USB-A to USB-B data cable",
+    "DC-rated inline fuse and holder",
+    "DC-rated switch",
+    "DC-rated thermal cutoff",
+    "noncombustible mount and touch guard",
+    "off-breadboard insulated high-current terminals/wiring"
+  ],
+  "geometryExport": {
+    "glbGltfIncluded": false,
+    "reason": "Component-library meshes/textures are not exposed as exportable project files in this environment.",
+    "availableReferences": [
+      "component registry IDs",
+      "datasheet dimensions",
+      "orientation/terminal conventions in this manifest"
+    ],
+    "licenseNote": "No mesh binaries are claimed or fabricated in this handoff.",
+    "note": "No exported mesh/texture assets are supplied. Build original geometry from documented real-part dimensions and mark remaining approximate details."
+  }
+}

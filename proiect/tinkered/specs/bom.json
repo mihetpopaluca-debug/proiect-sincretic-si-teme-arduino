@@ -1,0 +1,202 @@
+[
+  {
+    "item": 1,
+    "name": "Arduino Uno R3",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "Main MCU. Powered by USB in physical build."
+  },
+  {
+    "item": 2,
+    "name": "USB-A to USB-B data cable",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Required to program/power Uno from PC."
+  },
+  {
+    "item": 3,
+    "name": "LM35DZ TO-92",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Not natively placeable in this 3D scene. Simulated by potentiometer source path only."
+  },
+  {
+    "item": 4,
+    "name": "16x2 LCD with I2C backpack",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "Address 0x27 in firmware."
+  },
+  {
+    "item": 5,
+    "name": "Momentary push button",
+    "type": "physical-required",
+    "qty_physical": 4,
+    "qty_simulation": 4,
+    "notes": "OK/Cancel/Plus/Minus, wired to GND with INPUT_PULLUP."
+  },
+  {
+    "item": 6,
+    "name": "IRLZ44N low-side MOSFET stage",
+    "type": "simulation-model-and-physical-reference",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "Physical module terminals are NOT assumed. Current model is bare low-side MOSFET topology."
+  },
+  {
+    "item": 7,
+    "name": "12 V / 5 W incandescent bulb (W5W/T10)",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "In simulation replaced by 24Ω+4.7Ω series hot-load equivalent (~28.7Ω)."
+  },
+  {
+    "item": 8,
+    "name": "W5W/T10 bulb holder",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Mechanical/electrical fixture for lamp."
+  },
+  {
+    "item": 9,
+    "name": "12 V regulated supply (>=2 A)",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "Simulated as 12 V source component."
+  },
+  {
+    "item": 10,
+    "name": "Full-size solderless breadboard",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "For low-power logic wiring only."
+  },
+  {
+    "item": 11,
+    "name": "Jumper wires male-male",
+    "type": "physical-required",
+    "qty_physical": 30,
+    "qty_simulation": 0,
+    "notes": "Approximate quantity."
+  },
+  {
+    "item": 12,
+    "name": "Jumper wires male-female",
+    "type": "physical-required",
+    "qty_physical": 10,
+    "qty_simulation": 0,
+    "notes": "Approximate quantity."
+  },
+  {
+    "item": 13,
+    "name": "Resistor 220 ohm, THT 1/4 W",
+    "type": "used-both",
+    "qty_physical": 1,
+    "qty_simulation": 1,
+    "notes": "Gate series resistor on D9."
+  },
+  {
+    "item": 14,
+    "name": "Resistor 10k ohm, THT 1/4 W",
+    "type": "used-both",
+    "qty_physical": 7,
+    "qty_simulation": 7,
+    "notes": "1 gate pulldown + 5 disturbance chain + 1 LM35 bias."
+  },
+  {
+    "item": 15,
+    "name": "Resistor 2.2k ohm, THT 1/4 W",
+    "type": "used-both",
+    "qty_physical": 2,
+    "qty_simulation": 2,
+    "notes": "LM35 isolation to A0 and A1."
+  },
+  {
+    "item": 16,
+    "name": "Ceramic capacitor 100 nF (radial THT)",
+    "type": "used-both",
+    "qty_physical": 3,
+    "qty_simulation": 3,
+    "notes": "A0 filter, A1 filter, 5V decoupling. One spare remains from 4-piece stock."
+  },
+  {
+    "item": 17,
+    "name": "Simulation-only hot-load resistor 24 ohm",
+    "type": "simulation-only",
+    "qty_physical": 0,
+    "qty_simulation": 1,
+    "notes": "Do NOT purchase/use as bulb substitute."
+  },
+  {
+    "item": 18,
+    "name": "Simulation-only hot-load resistor 4.7 ohm",
+    "type": "simulation-only",
+    "qty_physical": 0,
+    "qty_simulation": 1,
+    "notes": "Do NOT purchase/use as bulb substitute."
+  },
+  {
+    "item": 19,
+    "name": "Simulation-only potentiometer 10k",
+    "type": "simulation-only",
+    "qty_physical": 0,
+    "qty_simulation": 1,
+    "notes": "Used to emulate LM35 signal in current simulator setup."
+  },
+  {
+    "item": 20,
+    "name": "DC barrel connector 5.5x2.1 mm",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Power entry hardware."
+  },
+  {
+    "item": 21,
+    "name": "Main DC ON/OFF switch",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Must be DC-rated for lamp current and inrush."
+  },
+  {
+    "item": 22,
+    "name": "1 A fuse + holder",
+    "type": "physical-required-with-rating-check",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Still requires inrush suitability verification (likely time-delay fuse selection)."
+  },
+  {
+    "item": 23,
+    "name": "84 C thermal fuse + holder strategy",
+    "type": "physical-required-with-placement-check",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Not modeled in simulator; mechanical placement and DC rating remain unresolved."
+  },
+  {
+    "item": 24,
+    "name": "Terminal blocks/crimp connectors + insulated 12 V wiring",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Use for high-current loop outside breadboard."
+  },
+  {
+    "item": 25,
+    "name": "Heat-resistant insulation + noncombustible bulb mount",
+    "type": "physical-required",
+    "qty_physical": 1,
+    "qty_simulation": 0,
+    "notes": "Safety-critical physical integration; not simulator-validated."
+  }
+]

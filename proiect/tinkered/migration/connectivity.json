@@ -1,0 +1,202 @@
+{
+  "source": "wiring/wiring.json",
+  "source_sha256": "0f0cb266ecb878177820c94c050c6cdeb8bbf830c4514e85b1a8c1501c5eb82b",
+  "assumptions": [
+    "Standard five-hole breadboard strips a-e/f-j; each named virtual rail continuous. Verify actual physical board rails separately.",
+    "Tactile A1/A2 and B1/B2 internally common; pressing joins sides."
+  ],
+  "nets": [
+    {
+      "name": "A0",
+      "connections": [
+        "arduino_1:A0",
+        "c_a0:pin1",
+        "r_dist5:pin2",
+        "r_lm35_iso_a0:pin2"
+      ]
+    },
+    {
+      "name": "A1",
+      "connections": [
+        "arduino_1:A1",
+        "c_a1:pin1",
+        "r_lm35_iso_a1:pin2"
+      ]
+    },
+    {
+      "name": "NET_3",
+      "connections": [
+        "arduino_1:SCL",
+        "lcd_1:SCL"
+      ]
+    },
+    {
+      "name": "NET_4",
+      "connections": [
+        "arduino_1:SDA",
+        "lcd_1:SDA"
+      ]
+    },
+    {
+      "name": "LM35_SIM",
+      "connections": [
+        "pot_lm35:SIG",
+        "r_lm35_bias:pin1",
+        "r_lm35_iso_a0:pin1",
+        "r_lm35_iso_a1:pin1"
+      ]
+    },
+    {
+      "name": "DISTCTRL",
+      "connections": [
+        "arduino_1:D10",
+        "r_dist1:pin1"
+      ]
+    },
+    {
+      "name": "NET_7",
+      "connections": [
+        "arduino_1:D2",
+        "btn_ok:B1",
+        "btn_ok:B2"
+      ]
+    },
+    {
+      "name": "NET_8",
+      "connections": [
+        "r_dist1:pin2",
+        "r_dist2:pin1"
+      ]
+    },
+    {
+      "name": "NET_9",
+      "connections": [
+        "arduino_1:D3",
+        "btn_cancel:B1",
+        "btn_cancel:B2"
+      ]
+    },
+    {
+      "name": "NET_10",
+      "connections": [
+        "r_dist2:pin2",
+        "r_dist3:pin1"
+      ]
+    },
+    {
+      "name": "HEATPWM",
+      "connections": [
+        "arduino_1:D9",
+        "r_gate:pin1"
+      ]
+    },
+    {
+      "name": "NET_12",
+      "connections": [
+        "r_dist3:pin2",
+        "r_dist4:pin1"
+      ]
+    },
+    {
+      "name": "NET_13",
+      "connections": [
+        "arduino_1:D4",
+        "btn_plus:B1",
+        "btn_plus:B2"
+      ]
+    },
+    {
+      "name": "NET_14",
+      "connections": [
+        "r_dist4:pin2",
+        "r_dist5:pin1"
+      ]
+    },
+    {
+      "name": "GATE",
+      "connections": [
+        "q_heat:G",
+        "r_gate:pin2",
+        "r_gpulldown:pin1"
+      ]
+    },
+    {
+      "name": "V12",
+      "connections": [
+        "bat_12:VCC",
+        "r_bulb_hot1:pin1"
+      ]
+    },
+    {
+      "name": "GND",
+      "connections": [
+        "arduino_1:GND",
+        "bat_12:GND",
+        "btn_cancel:A1",
+        "btn_cancel:A2",
+        "btn_minus:A1",
+        "btn_minus:A2",
+        "btn_ok:A1",
+        "btn_ok:A2",
+        "btn_plus:A1",
+        "btn_plus:A2",
+        "c_a0:pin2",
+        "c_a1:pin2",
+        "c_vcc:pin2",
+        "lcd_1:GND",
+        "pot_lm35:GND",
+        "q_heat:S",
+        "r_gpulldown:pin2",
+        "r_lm35_bias:pin2"
+      ]
+    },
+    {
+      "name": "NET_18",
+      "connections": [
+        "arduino_1:D5",
+        "btn_minus:B1",
+        "btn_minus:B2"
+      ]
+    },
+    {
+      "name": "DRAIN",
+      "connections": [
+        "q_heat:D",
+        "r_bulb_hot2:pin2"
+      ]
+    },
+    {
+      "name": "HEAT_MID",
+      "connections": [
+        "r_bulb_hot1:pin2",
+        "r_bulb_hot2:pin1"
+      ]
+    },
+    {
+      "name": "V5",
+      "connections": [
+        "arduino_1:5V",
+        "c_vcc:pin1",
+        "lcd_1:VCC",
+        "pot_lm35:VCC"
+      ]
+    }
+  ],
+  "ordered_paths_not_nets": {
+    "heater": [
+      "bat_12:VCC",
+      "r_bulb_hot1 (24 ohm)",
+      "HEAT_MID",
+      "r_bulb_hot2 (4.7 ohm)",
+      "q_heat:D",
+      "q_heat:S",
+      "GND"
+    ],
+    "shunt": [
+      "arduino_1:D10",
+      "five separate 10k series resistors",
+      "A0"
+    ]
+  },
+  "scope": "Tinkered bare low-side MOSFET simulation ONLY; NOT the DFR0457 physical netlist."
+}

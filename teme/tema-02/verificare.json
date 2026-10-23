@@ -1,0 +1,155 @@
+{
+  "date": "2026-10-23",
+  "independent_avr_compile": [
+    {
+      "variant": "LM35",
+      "status": "PASS",
+      "flash_bytes": 5954,
+      "static_ram_bytes": 294
+    },
+    {
+      "variant": "TMP36",
+      "status": "PASS",
+      "flash_bytes": 5958,
+      "static_ram_bytes": 294
+    }
+  ],
+  "native_tmp36_temperature_tests": [
+    {
+      "label": "TMP36_-10C",
+      "sensor_c": -10,
+      "lcd": [
+        "Temp:  -10.0 C  ",
+        "Ora: 12:01:47   "
+      ],
+      "temperature_error_c": 0,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "TMP36_0C",
+      "sensor_c": 0,
+      "lcd": [
+        "Temp:   -0.2 C  ",
+        "Ora: 12:01:49   "
+      ],
+      "temperature_error_c": -0.2,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "TMP36_50C",
+      "sensor_c": 50,
+      "lcd": [
+        "Temp:   50.1 C  ",
+        "Ora: 12:01:50   "
+      ],
+      "temperature_error_c": 0.1,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "TMP36_100C",
+      "sensor_c": 100,
+      "lcd": [
+        "Temp:   99.9 C  ",
+        "Ora: 12:01:52   "
+      ],
+      "temperature_error_c": -0.1,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "TMP36_25C",
+      "sensor_c": 25,
+      "lcd": [
+        "Temp:   24.7 C  ",
+        "Ora: 12:01:54   "
+      ],
+      "temperature_error_c": -0.3,
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "lm35_equivalent_voltage_tests": [
+    {
+      "label": "LM35_EQUIVALENT_250mV",
+      "configured_voltage_mv": 250,
+      "expected_temperature_c": 25,
+      "sensor_c": 25,
+      "lcd": [
+        "Temp:   24.9 C  ",
+        "Ora: 12:01:05   "
+      ],
+      "temperature_error_c": -0.1,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "LM35_EQUIVALENT_500mV",
+      "configured_voltage_mv": 500,
+      "expected_temperature_c": 50,
+      "sensor_c": 25,
+      "lcd": [
+        "Temp:   49.8 C  ",
+        "Ora: 12:01:06   "
+      ],
+      "temperature_error_c": -0.2,
+      "pass": true,
+      "errors": []
+    },
+    {
+      "label": "LM35_EQUIVALENT_1000mV",
+      "configured_voltage_mv": 1000,
+      "expected_temperature_c": 100,
+      "sensor_c": 25,
+      "lcd": [
+        "Temp:  100.1 C  ",
+        "Ora: 12:01:08   "
+      ],
+      "temperature_error_c": 0.1,
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "midnight_rollover": {
+    "pass": true,
+    "initial": "23:59:58",
+    "lcd": [
+      "Temp:   24.7 C  ",
+      "Ora: 00:00:04   "
+    ],
+    "serial": "23:59:58, ADC0=153, T=24.7 C\r\n23:59:59, ADC0=153, T=24.7 C\r\n00:00:00, ADC0=153, T=24.7 C\r\n00:00:01, ADC0=153, T=24.7 C\r\n00:00:02, ADC0=153, T=24.7 C\r\n00:00:03, ADC0=153, T=24.7 C\r\n00:00:04, ADC0=153, T=24.7 C\r\n"
+  },
+  "continuous_clock": {
+    "lcd": [
+      "Temp:   24.7 C  ",
+      "Ora: 12:03:20   "
+    ],
+    "simulator_time": "00:03:20",
+    "serial_tail": "12:03:01, ADC0=153, T=24.7 C\r\n12:03:02, ADC0=153, T=24.7 C\r\n12:03:03, ADC0=153, T=24.7 C\r\n12:03:04, ADC0=153, T=24.7 C\r\n12:03:05, ADC0=153, T=24.7 C\r\n12:03:06, ADC0=153, T=24.7 C\r\n12:03:07, ADC0=153, T=24.7 C\r\n12:03:08, ADC0=153, T=24.7 C\r\n12:03:09, ADC0=153, T=24.7 C\r\n12:03:10, ADC0=153, T=24.7 C\r\n12:03:11, ADC0=153, T=24.7 C\r\n12:03:12, ADC0=153, T=24.7 C\r\n12:03:13, ADC0=153, T=24.7 C\r\n12:03:14, ADC0=153, T=24.7 C\r\n12:03:15, ADC0=153, T=24.7 C\r\n12:03:16, ADC0=153, T=24.7 C\r\n12:03:17, ADC0=153, T=24.7 C\r\n12:03:18, ADC0=153, T=24.7 C\r\n12:03:19, ADC0=153, T=24.7 C\r\n12:03:20, ADC0=153, T=24.7 C\r\n"
+  },
+  "connections": {
+    "checked": 18,
+    "passed": 18
+  },
+  "final_state": {
+    "devices": 5,
+    "wires": 18,
+    "lcd": [
+      "Temp:   24.7 C  ",
+      "Ora: 12:00:33   "
+    ],
+    "breakdowns": [],
+    "source_sha256": "01807192d1ec75a00497f3d03768973a37c5ca0a5a84c4ccb9986ee4c47641b8",
+    "source_matches_repository": true,
+    "persisted_after_reload": true
+  },
+  "physical_tests": "NOT PERFORMED",
+  "limitations": [
+    "TMP36 is the native temperature-sensor substitute; no physical LM35 was measured.",
+    "LM35 firmware was exercised with declared equivalent voltages from a temporary potentiometer fixture.",
+    "No lamp-to-sensor thermal test or complete PID assembly is part of Tema 2.",
+    "Clock starts from constants and is not an RTC or synchronised time source."
+  ]
+}

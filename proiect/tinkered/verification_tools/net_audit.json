@@ -1,0 +1,8 @@
+{
+  "matches_3D_conductive_net_partition": true,
+  "compared_connected_terminals": 70,
+  "3D_nets": 21,
+  "schematic_nets": 21,
+  "unexpected_connections": [],
+  "scope": "Static conductor geometry and net-label check with real registry pin coordinates. Not behavioural SPICE, AVR or physical testing."
+}

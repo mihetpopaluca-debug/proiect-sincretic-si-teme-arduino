@@ -1,0 +1,17 @@
+# Build and local editor output
+.pio/
+.vscode/
+.idea/
+*.elf
+*.hex
+*.o
+*.exe
+__pycache__/
+# Private configuration and browser/export state
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.tinkered/

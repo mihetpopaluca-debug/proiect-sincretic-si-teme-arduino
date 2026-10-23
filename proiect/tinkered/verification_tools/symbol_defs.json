@@ -1,0 +1,679 @@
+{
+  "defs": [
+    {
+      "type": "reg:arduino-uno",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "D0",
+            "number": "1",
+            "x": -6,
+            "y": -15,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "RX"
+            ]
+          },
+          {
+            "id": "2",
+            "label": "D1",
+            "number": "2",
+            "x": -6,
+            "y": -13,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "TX"
+            ]
+          },
+          {
+            "id": "3",
+            "label": "D2",
+            "number": "3",
+            "x": -6,
+            "y": -11,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "4",
+            "label": "D3",
+            "number": "4",
+            "x": -6,
+            "y": -9,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "PWM"
+            ]
+          },
+          {
+            "id": "5",
+            "label": "D4",
+            "number": "5",
+            "x": -6,
+            "y": -7,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "6",
+            "label": "D5",
+            "number": "6",
+            "x": -6,
+            "y": -5,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "PWM"
+            ]
+          },
+          {
+            "id": "7",
+            "label": "D6",
+            "number": "7",
+            "x": -6,
+            "y": -3,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "PWM"
+            ]
+          },
+          {
+            "id": "8",
+            "label": "D7",
+            "number": "8",
+            "x": -6,
+            "y": -1,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "9",
+            "label": "D8",
+            "number": "9",
+            "x": -6,
+            "y": 1,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "10",
+            "label": "D9",
+            "number": "10",
+            "x": -6,
+            "y": 3,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "PWM"
+            ]
+          },
+          {
+            "id": "11",
+            "label": "D10",
+            "number": "11",
+            "x": -6,
+            "y": 5,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "SS",
+              "PWM"
+            ]
+          },
+          {
+            "id": "12",
+            "label": "D11",
+            "number": "12",
+            "x": -6,
+            "y": 7,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "MOSI",
+              "PWM"
+            ]
+          },
+          {
+            "id": "13",
+            "label": "D12",
+            "number": "13",
+            "x": -6,
+            "y": 9,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "MISO"
+            ]
+          },
+          {
+            "id": "14",
+            "label": "D13",
+            "number": "14",
+            "x": -6,
+            "y": 11,
+            "side": "L",
+            "electricalType": "bidirectional",
+            "aliases": [
+              "SCK",
+              "LED"
+            ]
+          },
+          {
+            "id": "15",
+            "label": "SDA",
+            "number": "15",
+            "x": -6,
+            "y": 13,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "16",
+            "label": "SCL",
+            "number": "16",
+            "x": -6,
+            "y": 15,
+            "side": "L",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "17",
+            "label": "A0",
+            "number": "17",
+            "x": 6,
+            "y": -15,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "18",
+            "label": "A1",
+            "number": "18",
+            "x": 6,
+            "y": -13,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "19",
+            "label": "A2",
+            "number": "19",
+            "x": 6,
+            "y": -11,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "20",
+            "label": "A3",
+            "number": "20",
+            "x": 6,
+            "y": -9,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "21",
+            "label": "A4",
+            "number": "21",
+            "x": 6,
+            "y": -7,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "22",
+            "label": "A5",
+            "number": "22",
+            "x": 6,
+            "y": -5,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "23",
+            "label": "5V",
+            "number": "23",
+            "x": 6,
+            "y": -3,
+            "side": "R",
+            "electricalType": "power_out"
+          },
+          {
+            "id": "24",
+            "label": "3V3",
+            "number": "24",
+            "x": 6,
+            "y": -1,
+            "side": "R",
+            "electricalType": "power_out",
+            "aliases": [
+              "3.3V"
+            ]
+          },
+          {
+            "id": "25",
+            "label": "VIN",
+            "number": "25",
+            "x": 6,
+            "y": 1,
+            "side": "R",
+            "electricalType": "power_in"
+          },
+          {
+            "id": "26",
+            "label": "GND",
+            "number": "26",
+            "x": 6,
+            "y": 3,
+            "side": "R",
+            "electricalType": "power_in"
+          },
+          {
+            "id": "27",
+            "label": "GND2",
+            "number": "27",
+            "x": 6,
+            "y": 5,
+            "side": "R",
+            "electricalType": "power_in"
+          },
+          {
+            "id": "28",
+            "label": "GND3",
+            "number": "28",
+            "x": 6,
+            "y": 7,
+            "side": "R",
+            "electricalType": "power_in"
+          },
+          {
+            "id": "29",
+            "label": "RESET",
+            "number": "29",
+            "x": 6,
+            "y": 9,
+            "side": "R",
+            "electricalType": "input"
+          },
+          {
+            "id": "30",
+            "label": "IOREF",
+            "number": "30",
+            "x": 6,
+            "y": 11,
+            "side": "R",
+            "electricalType": "power_out"
+          },
+          {
+            "id": "31",
+            "label": "AREF",
+            "number": "31",
+            "x": 6,
+            "y": 13,
+            "side": "R",
+            "electricalType": "input"
+          },
+          {
+            "id": "32",
+            "label": "NC",
+            "number": "32",
+            "x": 6,
+            "y": 15,
+            "side": "R",
+            "electricalType": "no_connect"
+          }
+        ]
+      }
+    },
+    {
+      "type": "reg:lcd-1602-i2c",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "GND",
+            "number": "1",
+            "x": -6,
+            "y": -1,
+            "side": "L",
+            "electricalType": "power_in",
+            "aliases": [
+              "-",
+              "neg",
+              "NEG",
+              "negative",
+              "minus",
+              "V-",
+              "VSS",
+              "VEE",
+              "Gnd",
+              "ground",
+              "GROUND"
+            ]
+          },
+          {
+            "id": "2",
+            "label": "VCC",
+            "number": "2",
+            "x": -6,
+            "y": 1,
+            "side": "L",
+            "electricalType": "power_in",
+            "aliases": [
+              "+",
+              "pos",
+              "POS",
+              "positive",
+              "plus",
+              "V+",
+              "VDD",
+              "Vcc",
+              "PWR",
+              "POWER",
+              "power",
+              "5V"
+            ]
+          },
+          {
+            "id": "3",
+            "label": "SDA",
+            "number": "3",
+            "x": 6,
+            "y": -1,
+            "side": "R",
+            "electricalType": "bidirectional"
+          },
+          {
+            "id": "4",
+            "label": "SCL",
+            "number": "4",
+            "x": 6,
+            "y": 1,
+            "side": "R",
+            "electricalType": "bidirectional"
+          }
+        ]
+      }
+    },
+    {
+      "type": "reg:battery-12v",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "VCC",
+            "number": "1",
+            "x": -6,
+            "y": 0,
+            "side": "L",
+            "electricalType": "power_out",
+            "aliases": [
+              "+",
+              "pos",
+              "POS",
+              "positive",
+              "plus",
+              "V+",
+              "VDD",
+              "Vcc",
+              "PWR",
+              "POWER",
+              "power",
+              "BAT+",
+              "Positive"
+            ]
+          },
+          {
+            "id": "2",
+            "label": "GND",
+            "number": "2",
+            "x": 6,
+            "y": 0,
+            "side": "R",
+            "electricalType": "power_out",
+            "aliases": [
+              "-",
+              "neg",
+              "NEG",
+              "negative",
+              "minus",
+              "V-",
+              "VSS",
+              "VEE",
+              "Gnd",
+              "ground",
+              "GROUND",
+              "BAT-",
+              "Negative"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "reg:mosfet-irlz44n",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "S",
+            "number": "1",
+            "x": -6,
+            "y": -1,
+            "side": "L",
+            "electricalType": "passive",
+            "aliases": [
+              "source",
+              "SOURCE",
+              "s",
+              "Source"
+            ]
+          },
+          {
+            "id": "2",
+            "label": "G",
+            "number": "2",
+            "x": -6,
+            "y": 1,
+            "side": "L",
+            "electricalType": "input",
+            "aliases": [
+              "gate",
+              "GATE",
+              "g",
+              "Gate"
+            ]
+          },
+          {
+            "id": "3",
+            "label": "D",
+            "number": "3",
+            "x": 6,
+            "y": 0,
+            "side": "R",
+            "electricalType": "passive",
+            "aliases": [
+              "drain",
+              "DRAIN",
+              "d",
+              "Drain"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "reg:potentiometer-10000",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "VCC",
+            "number": "1",
+            "x": -6,
+            "y": -1,
+            "side": "L",
+            "electricalType": "power_in",
+            "aliases": [
+              "+",
+              "pos",
+              "POS",
+              "positive",
+              "plus",
+              "V+",
+              "VDD",
+              "Vcc",
+              "PWR",
+              "POWER",
+              "power",
+              "pin1"
+            ]
+          },
+          {
+            "id": "2",
+            "label": "SIG",
+            "number": "2",
+            "x": -6,
+            "y": 1,
+            "side": "L",
+            "electricalType": "passive",
+            "aliases": [
+              "signal",
+              "SIGNAL",
+              "sig",
+              "data",
+              "DATA",
+              "out",
+              "OUT",
+              "s",
+              "wiper",
+              "W",
+              "middle",
+              "pin2",
+              "Signal",
+              "Wiper"
+            ]
+          },
+          {
+            "id": "3",
+            "label": "GND",
+            "number": "3",
+            "x": 6,
+            "y": 0,
+            "side": "R",
+            "electricalType": "power_in",
+            "aliases": [
+              "-",
+              "neg",
+              "NEG",
+              "negative",
+              "minus",
+              "V-",
+              "VSS",
+              "VEE",
+              "Gnd",
+              "ground",
+              "GROUND",
+              "pin3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "resistor",
+      "def": {
+        "pins": [
+          {
+            "id": "t1",
+            "label": "",
+            "x": 0,
+            "y": -3,
+            "side": "T",
+            "electricalType": "passive"
+          },
+          {
+            "id": "t2",
+            "label": "",
+            "x": 0,
+            "y": 3,
+            "side": "B",
+            "electricalType": "passive"
+          }
+        ]
+      }
+    },
+    {
+      "type": "capacitor",
+      "def": {
+        "pins": [
+          {
+            "id": "t1",
+            "label": "",
+            "x": 0,
+            "y": -3,
+            "side": "T",
+            "electricalType": "passive"
+          },
+          {
+            "id": "t2",
+            "label": "",
+            "x": 0,
+            "y": 3,
+            "side": "B",
+            "electricalType": "passive"
+          }
+        ]
+      }
+    },
+    {
+      "type": "reg:push-button",
+      "def": {
+        "pins": [
+          {
+            "id": "1",
+            "label": "A1",
+            "number": "1",
+            "x": -6,
+            "y": -1,
+            "side": "L",
+            "electricalType": "passive"
+          },
+          {
+            "id": "2",
+            "label": "A2",
+            "number": "2",
+            "x": -6,
+            "y": 1,
+            "side": "L",
+            "electricalType": "passive"
+          },
+          {
+            "id": "3",
+            "label": "B1",
+            "number": "3",
+            "x": 6,
+            "y": -1,
+            "side": "R",
+            "electricalType": "passive"
+          },
+          {
+            "id": "4",
+            "label": "B2",
+            "number": "4",
+            "x": 6,
+            "y": 1,
+            "side": "R",
+            "electricalType": "passive"
+          }
+        ]
+      }
+    }
+  ]
+}

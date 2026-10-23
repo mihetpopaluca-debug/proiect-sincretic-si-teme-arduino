@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-14",
+  "source_sha256": "94dea10248c0f7aefad8ba2c5e3801e0bdcae5a33d65112823298c8af9b96998",
+  "export_zip_crc": "PASS",
+  "read_files": 15,
+  "static_wiring_checks": {
+    "A0 capacitor connected": true,
+    "A0 capacitor ground": true,
+    "A1 capacitor connected": true,
+    "A1 capacitor ground": true,
+    "Heater middle node": true,
+    "Heater supply": true,
+    "Heater drain": true,
+    "Common ground in bare MOSFET simulation": true,
+    "Gate resistor input": true,
+    "Gate pulldown": true,
+    "Gate pulldown ground": true,
+    "12 V, 5 V, ground separated": true,
+    "MOSFET terminals separated": true,
+    "LCD VCC": true,
+    "LCD GND": true,
+    "LCD SDA": true,
+    "LCD SCL": true,
+    "Sensor simulation supply": true,
+    "Sensor simulation ground": true,
+    "Supply bypass positive": true,
+    "Supply bypass ground": true,
+    "Shunt series joint 1": true,
+    "Shunt series joint 2": true,
+    "Shunt series joint 3": true,
+    "Shunt series joint 4": true,
+    "Shunt D10": true,
+    "Sensor source": true,
+    "Sensor bias ground": true,
+    "btn_ok input": true,
+    "btn_ok ground": true,
+    "btn_cancel input": true,
+    "btn_cancel ground": true,
+    "btn_plus input": true,
+    "btn_plus ground": true,
+    "btn_minus input": true,
+    "btn_minus ground": true
+  },
+  "independent_UNO_build": {
+    "result": "PASS",
+    "compiler": "Portable AVR-GCC16.1.0 x64; Arduino AVR framework5.2.0; LiquidCrystal_I2C1.1.4",
+    "flash_bytes": 20080,
+    "flash_max_bytes": 32256,
+    "static_RAM_bytes": 905,
+    "RAM_max_bytes": 2048,
+    "note": "Different compiler from Tinkered reported20718/917. Static RAM excludes runtime stack; neither proves runtime correctness."
+  },
+  "host_mocked_IO_checks": {
+    "passed": 8,
+    "total": 8,
+    "scope": "Startup ordering/freshness; genuine stall safe-off; absent LCD ACK; invalid A0; absent A1; COOL antiwindup cap; D10 release LOW latch. These are host checks with mocked Arduino I/O."
+  },
+  "live_Tinkered_3D": {
+    "first_attempt": "FAILED before execution: server SCons .sconsign311.tmp cache rename FileNotFoundError",
+    "retry": "Firmware ran; I2C0x27 ACK, LCD init completed; diagnostic tick1..15 and LCD DIAG:end observed",
+    "visible_LCD_startup_text": "PASS: PID ready observed on actual 3D LCD in internal browser capture. Panel partially clipped; no full second-line/readability claim.",
+    "full_runtime": "NOT TESTED: menus, countdown during phases, buttons, persistence, full run and plant coupling."
+  },
+  "physical_tests": "NOT TESTED",
+  "Tinkercad_tests": "NOT EXECUTED this procurement pass",
+  "website_changes": "NOT made in this procurement pass",
+  "historical_schematic_fault": {
+    "result": "UNRESOLVED;5 errors,3 warnings,16 suggestions",
+    "observed_errors": [
+      "A1 +5V shorted to ground",
+      "U1 5V shorted to ground",
+      "V12 driven by V1 and U3 supplies in parallel",
+      "ground net power_out conflict A1 +5V/U1 5V",
+      "ground net power_out conflict A1 +5V/U3 GND"
+    ],
+    "observed_warnings": [
+      "BTN_OK reaches only A1 D2",
+      "I2C SDA pullup",
+      "I2C SCL pullup"
+    ],
+    "interpretation": "Live view exposes both catalog A1 and registry U1 plus duplicate supplies. ZIP main.sch has one catalog UNO/one source. Saved export/live synchronization disagree. Do not assume the exported file itself contains every displayed duplicate."
+  },
+  "live_Tinkered_schematic_current": {
+    "result": "FIXED",
+    "errors": 0,
+    "warnings": 2,
+    "suggestions": 16,
+    "checks": [
+      "Immediate ERC",
+      "Tab reopening",
+      "Browser refresh with displayed Rules",
+      "Backend readback"
+    ],
+    "connected_net_partition_audit": {
+      "matches_3D_conductive_net_partition": true,
+      "compared_connected_terminals": 70,
+      "3D_nets": 21,
+      "schematic_nets": 21,
+      "unexpected_connections": [],
+      "scope": "Static conductor geometry and net-label check with real registry pin coordinates. Not behavioural SPICE, AVR or physical testing."
+    },
+    "remaining_warning_classification": "LCD module internal pull-up model advisories",
+    "firmware_and_3D_wiring_unchanged": true
+  },
+  "repository_layout_recheck": {
+    "date": "2026-10-23",
+    "static_net_partition": "PASS: 70 connected terminals, 21 nets, no unexpected connections",
+    "host_mocked_io": "PASS: 8/8; not AVR or physical simulation",
+    "firmware_unchanged": true
+  }
+}
