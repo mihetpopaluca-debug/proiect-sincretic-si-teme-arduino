@@ -18,8 +18,11 @@ ADC0 este configurat prin registre, iar Timer1 genereaza actualizarea la fiecare
 
 ## Proiectul de reglare a temperaturii
 
-- [Exportul Tinkered corectat](proiect/tinkered/README.md): surse, schema, cablare 3D si documentatie.
+- [Stadiul din 16.11.2026](proiect/progres/2026-11-16.md): schema revizuita, analiza in simulare si primele componente cumparate.
+- [Exportul Tinkered din octombrie](proiect/tinkered/README.md): surse, schema, cablare 3D si documentatie pentru prototipul initial.
 - [Jurnalul din 17.10.2026](proiect/progres/2026-10-17.md), cu imaginile originale.
-- [Jurnalul in HTML](proiect/progres/2026-10-17.html).
+- [Rezumatul actual in HTML](proiect/progres/2026-11-16.html), folosit si pentru actualizarea de pe Campus.
+
+Au fost cumparate LCD-ul 16x2, adaptorul I2C, o bareta de pini, un breadboard si doua seturi de fire pentru semnale. Completarea achizitiilor, montajul si probele termice urmeaza.
 
 Tema 2 este independenta de proiectul PID. Pentru proiectul PID, functionarea termica si protectiile montajului complet nu au fost validate fizic. Rezultatele software, verificarile structurale si simularile sunt marcate distinct in documentatie.

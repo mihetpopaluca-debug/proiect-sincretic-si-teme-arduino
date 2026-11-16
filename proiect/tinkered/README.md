@@ -1,5 +1,7 @@
 # Arduino Uno PID Temperature Control (Repaired)
 
+Historical simulation export from October 2026. The component selection has since been revised; see the [progress update of 16 November](../progres/2026-11-16.md). This export has not been regenerated for that selection. The source and verification results below describe this earlier prototype.
+
 This project implements a 3-phase PID temperature controller for Arduino Uno with:
 - 16x2 I2C LCD + 4 buttons (`OK`, `Cancel`, `+`, `-`)
 - PID control with elapsed-time integral/derivative handling
@@ -7,7 +9,7 @@ This project implements a 3-phase PID temperature controller for Arduino Uno wit
 - Electrical disturbance injection on the measurement path using D10 in LOW/Hi-Z mode and PRNG timing
 - Separate 12 V heater power loop switched by one IRLZ44N low-side MOSFET
 
-## Current simulation model vs physical target
+## October simulation model vs physical target
 
 Physical target:
 - LM35DZ temperature sensor
