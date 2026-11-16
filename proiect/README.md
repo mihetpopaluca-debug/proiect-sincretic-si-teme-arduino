@@ -4,7 +4,7 @@ Proiect de reglare a temperaturii cu Arduino UNO R3, senzor LM35, bec incandesce
 
 ## Stadiu la 16.11.2026
 
-Schema si alegerea pieselor au fost revizuite, iar modelul termic si reglajele PID au fost analizate in simulare. Au fost cumparate afisajul, adaptorul I2C si materialele pentru primele probe de semnal. Montajul complet si verificarile termice urmeaza.
+Am revizuit schema si alegerea pieselor si am analizat modelul termic si reglajele PID in simulare. Am cumparat afisajul, adaptorul I2C, materialele pentru probele de semnal, tuburile izolatoare si cinci sigurante termice. Mai raman de achizitionat celelalte piese si ansamblul bec-soclu. Montajul complet si verificarile termice urmeaza.
 
 - [Progresul actual si componentele cumparate](progres/2026-11-16.md).
 - [Rezumatul actual in HTML](progres/2026-11-16.html).

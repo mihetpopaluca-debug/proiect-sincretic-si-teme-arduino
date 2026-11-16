@@ -23,6 +23,6 @@ ADC0 este configurat prin registre, iar Timer1 genereaza actualizarea la fiecare
 - [Jurnalul din 17.10.2026](proiect/progres/2026-10-17.md), cu imaginile originale.
 - [Rezumatul actual in HTML](proiect/progres/2026-11-16.html), folosit si pentru actualizarea de pe Campus.
 
-Au fost cumparate LCD-ul 16x2, adaptorul I2C, o bareta de pini, un breadboard si doua seturi de fire pentru semnale. Completarea achizitiilor, montajul si probele termice urmeaza.
+Am cumparat LCD-ul 16x2, adaptorul I2C, o bareta de pini, un breadboard, doua seturi de fire pentru semnale, tuburile izolatoare si cinci sigurante termice. Mai am de completat achizitia celorlalte piese si a ansamblului bec-soclu, apoi voi realiza montajul si probele termice.
 
 Tema 2 este independenta de proiectul PID. Pentru proiectul PID, functionarea termica si protectiile montajului complet nu au fost validate fizic. Rezultatele software, verificarile structurale si simularile sunt marcate distinct in documentatie.
