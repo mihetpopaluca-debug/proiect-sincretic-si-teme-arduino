@@ -4,7 +4,7 @@ Cod, scheme si verificari pentru Arduino UNO R3, organizate in doua parti separa
 
 | Folder | Continut |
 |---|---|
-| [proiect](proiect/README.md) | Proiectul de reglare PID a temperaturii: prototip Tinkered, scheme, firmware si jurnalul prezentat pe Campus. |
+| [proiect](proiect/README.md) | Proiectul de reglare PID a temperaturii: firmware, simulari, scheme si jurnalul de progres. |
 | [teme](teme/README.md) | Temele de laborator, cu programe, cerinte si rezultate de simulare. |
 
 ## Tema 2 - LCD si temperatura
@@ -18,11 +18,8 @@ ADC0 este configurat prin registre, iar Timer1 genereaza actualizarea la fiecare
 
 ## Proiectul de reglare a temperaturii
 
-- [Stadiul din 16.11.2026](proiect/progres/2026-11-16.md): schema revizuita, analiza in simulare si primele componente cumparate.
-- [Exportul Tinkered din octombrie](proiect/tinkered/README.md): surse, schema, cablare 3D si documentatie pentru prototipul initial.
-- [Jurnalul din 17.10.2026](proiect/progres/2026-10-17.md), cu imaginile originale.
-- [Rezumatul actual in HTML](proiect/progres/2026-11-16.html), folosit si pentru actualizarea de pe Campus.
+- [Stadiul din 17.12.2026](proiect/progres/2026-12-17.md) si [etapa din noiembrie](proiect/progres/2026-11-16.md).
+- [Programele pentru Arduino UNO](proiect/firmware/README.md) si [rezultatele simularii termice](proiect/simulare/README.md).
+- [Prototipul Tinkered](proiect/tinkered/README.md) si [jurnalul din octombrie](proiect/progres/2026-10-17.md).
 
-Am cumparat LCD-ul 16x2, adaptorul I2C, o bareta de pini, un breadboard, doua seturi de fire pentru semnale, tuburile izolatoare si cinci sigurante termice. Mai am de completat achizitia celorlalte piese si a ansamblului bec-soclu, apoi voi realiza montajul si probele termice.
-
-Tema 2 este independenta de proiectul PID. Pentru proiectul PID, functionarea termica si protectiile montajului complet nu au fost validate fizic. Rezultatele software, verificarile structurale si simularile sunt marcate distinct in documentatie.
+Am incheiat achizitiile pentru proiect si am compilat programul de reglare. Urmeaza verificarea ultimelor piese, montajul si probele termice. Rezultatele simularii descriu comportarea modelului. Functionarea circuitului si a protectiilor ramane de verificat experimental.
